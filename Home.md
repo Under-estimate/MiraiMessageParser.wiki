@@ -1,5 +1,5 @@
 Welcome to the MiraiMessageParser wiki!
-We've supported the following rich message types:
+We've supported the following rich message types:  
 Names with ~strikeout~ means their parsing processes are supported by mirai officially.
 | Name | Type | Test Resource |
 | --- | --- | --- |
