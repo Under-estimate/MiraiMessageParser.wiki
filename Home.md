@@ -6,8 +6,10 @@ Names with ~strikeout~ means their parsing processes are supported by mirai offi
 | Audio | XML | ❌ |
 | AutoReply | JSON | ❌ |
 | BannerImage | JSON | ❌ |
+| ContactCard | XML | ✅ |
 | GroupAlbum | JSON | ❌ |
 | GroupAnnounce | JSON | ❌ |
+| GroupCard | XML | ✅ |
 | GroupDragon | JSON | ❌ |
 | Homework | XML | ✅ |
 | GroupVote | XML | ✅ |
@@ -17,6 +19,6 @@ Names with ~strikeout~ means their parsing processes are supported by mirai offi
 | ~Music~ | JSON | ❌ |
 | Picture | XML | ✅ |
 | PictureText | XML | ❌ |
-| QZoneAlbum | JSON | ❌ |
+| QZoneAlbum | JSON | ✅ |
 | VideoMessage | JSON | ✅ |
-| WebMessage | JSON | ✅ |
+| WebMessage | XML&JSON | ✅ |
